@@ -75,6 +75,11 @@
 !/tools/capture/
 /tools/capture/*
 !/tools/capture/*.py
+!/tools/capture/wechat/
+/tools/capture/wechat/*
+!/tools/capture/wechat/capture-frog-cdp.js
+!/tools/capture/wechat/build_frog_save.py
+!/tools/capture/wechat/wxapkg_inspect_extract.py
 !/tools/resources/
 /tools/resources/*
 !/tools/resources/scan_eab_cache.py
@@ -114,3 +119,8 @@
 *.p12
 *.jks
 *.keystore
+
+# WeChat migration data must never enter Git.
+*.frogsave
+*.wxapkg
+**/*PHOTO-DATA-ONLY*
